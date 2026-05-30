@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names "CMakeFiles/distill-node.dir/src/main.cpp.o" "CMakeFiles/distill-node.dir/src/sensor.cpp.o" "CMakeFiles/distill-node.dir/src/reporter.cpp.o" -o distill-node  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/libcurl.tbd
